@@ -3,6 +3,7 @@
 // werkt al, maar valt daar nu nog terug op het Engels.
 const I18N = {
   nl: {
+    cta_donate: "Steun JM-Orgue en JM-Rec", donation_note: "Een vrijwillige bijdrage helpt de verdere ontwikkeling van beide programma’s.",
     page_title: "JM-Rec — Pijporgels samplen voor JM-Orgue",
     tagline: "Pijporgels samplen, zonder gedoe.",
     sub: "JM-Rec neemt pijp voor pijp op, loopt automatisch door klavieren en registers heen en schrijft het resultaat weg in het mapformaat dat JM-Orgue direct leest. Bediening vanaf elke telefoon of tablet in het netwerk, zonder app te installeren.",
@@ -66,6 +67,7 @@ const I18N = {
   },
 
   en: {
+    cta_donate: "Support JM-Orgue and JM-Rec", donation_note: "A voluntary donation helps support the continued development of both programs.",
     page_title: "JM-Rec — Sampling pipe organs for JM-Orgue",
     tagline: "Sample pipe organs, no fuss.",
     sub: "JM-Rec records pipe by pipe, walks through manuals and stops automatically, and writes the result into the folder format JM-Orgue reads directly. Control from any phone or tablet on the network, with nothing to install.",
@@ -129,6 +131,7 @@ const I18N = {
   },
 
   de: {
+    cta_donate: "JM-Orgue und JM-Rec unterstützen", donation_note: "Eine freiwillige Spende unterstützt die Weiterentwicklung beider Programme.",
     page_title: "JM-Rec — Pfeifenorgeln samplen für JM-Orgue",
     tagline: "Pfeifenorgeln samplen, ohne Theater.",
     sub: "JM-Rec nimmt Pfeife für Pfeife auf, läuft automatisch durch Manuale und Register und schreibt das Ergebnis in das Ordner-Format, das JM-Orgue direkt liest. Bedienung von jedem Smartphone oder Tablet im Netzwerk — nichts zu installieren.",
@@ -185,6 +188,7 @@ const I18N = {
     foot_tag: "Offizielle Releases frei zu verwenden und weiterzugeben. Quellcode: alle Rechte vorbehalten.",
   },
   fr: {
+    cta_donate: "Soutenir JM-Orgue et JM-Rec", donation_note: "Un don volontaire contribue au développement des deux logiciels.",
     page_title: "JM-Rec — Échantillonner les orgues à tuyaux pour JM-Orgue",
     tagline: "Échantillonner un orgue à tuyaux, sans histoires.",
     sub: "JM-Rec enregistre tuyau par tuyau, parcourt automatiquement les claviers et les jeux, et écrit le résultat dans la structure de dossiers que JM-Orgue lit directement. Pilotage depuis téléphone ou tablette sur le réseau, sans rien installer.",
@@ -241,6 +245,7 @@ const I18N = {
     foot_tag: "Versions publiées libres d’usage et de partage. Code source : tous droits réservés.",
   },
   it: {
+    cta_donate: "Sostieni JM-Orgue e JM-Rec", donation_note: "Una donazione volontaria sostiene lo sviluppo di entrambi i programmi.",
     page_title: "JM-Rec — Campionare organi a canne per JM-Orgue",
     tagline: "Campionare organi a canne, senza complicazioni.",
     sub: "JM-Rec registra canna per canna, scorre tastiere e registri in automatico e scrive il risultato nel formato di cartelle che JM-Orgue legge direttamente. Comando da qualunque telefono o tablet in rete, senza installare nulla.",
@@ -297,6 +302,7 @@ const I18N = {
     foot_tag: "Release ufficiali libere di essere usate e condivise. Codice sorgente: tutti i diritti riservati.",
   },
   es: {
+    cta_donate: "Apoya JM-Orgue y JM-Rec", donation_note: "Una donación voluntaria ayuda a continuar el desarrollo de ambos programas.",
     page_title: "JM-Rec — Samplear órganos de tubos para JM-Orgue",
     tagline: "Samplear un órgano de tubos, sin líos.",
     sub: "JM-Rec graba tubo por tubo, recorre teclados y registros automáticamente y escribe el resultado en el formato de carpetas que JM-Orgue lee directamente. Control desde cualquier teléfono o tableta en la red, sin instalar nada.",
@@ -353,6 +359,7 @@ const I18N = {
     foot_tag: "Releases oficiales libres de usar y compartir. Código fuente: todos los derechos reservados.",
   },
   pl: {
+    cta_donate: "Wesprzyj JM-Orgue i JM-Rec", donation_note: "Dobrowolna darowizna wspiera dalszy rozwój obu programów.",
     page_title: "JM-Rec — Sampling organów piszczałkowych dla JM-Orgue",
     tagline: "Sampling organów piszczałkowych, bez zamieszania.",
     sub: "JM-Rec nagrywa piszczałkę po piszczałce, automatycznie przechodzi przez klawiatury i rejestry oraz zapisuje wynik w formacie folderów, który JM-Orgue czyta bezpośrednio. Sterowanie z dowolnego telefonu lub tabletu w sieci, bez instalowania czegokolwiek.",
